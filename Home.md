@@ -1,1 +1,1 @@
-Welcome to the xcleague wiki!
+Welcome to the Paragliding in India wiki!
