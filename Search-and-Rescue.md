@@ -13,4 +13,7 @@ You need PLB - personal locator device with Search and Rescue plan that cover Pa
 * HELP! cannot make it home on my own, may have minor injury, meet me at my location(if you need help but do not want to trigger SOS and massive SAR operation)
 * Create a shared folder with your insurance, contacts, tracking link etc and share with your contacts. See [see this for example](https://drive.google.com/folderview?id=1-013irfId9kjVlY9njnTlCnhJLdxk9wx).
 
+#Cost?
+One time device cost $150-$400, recurring annual $300-$350
+
 See this for everything about [Paragliding in India](http://j.mp/paraglidingindia).
