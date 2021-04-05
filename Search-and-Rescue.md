@@ -15,7 +15,7 @@ You need PLB - personal locator device with Search and Rescue plan that cover Pa
 * Coverage not so good, good enough for North India, but Panchgani not so good.
 * Messages take upto 20min to go, so keep the device pointed to open sky for at least that much time. Do not assume the message has gone, so in case of needing help leave the device on.
 
-## Inreach
+## Inreach Mini
 ### Pros
 * 2 way messaging
 * good overall coverage
