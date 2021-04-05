@@ -3,6 +3,27 @@ You need PLB - personal locator device with Search and Rescue plan that cover Pa
 
 [Spot available in India on Amazon](https://www.amazon.in/Globalstar-Spot-Gen4-Satellite-Tracker/dp/B08F998MFH/)
 
+#Spot or inreach?
+
+## Spot
+### Pros
+* Lower device cost
+* 5 min tracking included in basic plan
+* Uses AAA batteries so you can carry spare
+### Cons
+* No 2 way messaging on gen 2/3/4 device
+* Coverage not so good, good enough for North India, but Panchgani not so good.
+* Messages take upto 20min to go, so keep the device pointed to open sky for at least that much time. Do not assume the message has gone, so in case of needing help leave the device on.
+
+## Inreach
+### Pros
+* 2 way messaging
+* good overall coverage
+
+### Cons
+* expensive, both device and plans
+* Recreation plan only do 10 min tracking interval
+
 # I got a device, what next?
 1. Activate the device, add primary contact as local person who will correspond with GEOS to get you rescued, family member as secondary contact. Being primary contact is a huge responsibility you are giving to someone, please check with the person beforehand if they want that kind of responsibility on your behalf, it should either be your very close friend or a local guide you fly with
 2. Get the good basic plan from Spot or Inreach(Recreation 10min tracking or expedition 2 min tracking)
