@@ -23,7 +23,7 @@ You need PLB - personal locator device with Search and Rescue plan that cover Pa
 ### Cons
 * expensive, both device and plans
 * Recreation plan only do 10 min tracking interval
-* Unsure legal status of two way satellite communication devices
+* [Unsure legal](https://support.garmin.com/en-US/?faq=Dq3CEPZjfRAhtToGD4Yrz9) status of two way satellite communication devices
 
 # I got a device, what next?
 1. Activate the device, add primary contact as local person who will correspond with GEOS to get you rescued, family member as secondary contact. Being primary contact is a huge responsibility you are giving to someone, please check with the person beforehand if they want that kind of responsibility on your behalf, it should either be your very close friend or a local guide you fly with
