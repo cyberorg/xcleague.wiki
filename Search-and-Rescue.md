@@ -13,7 +13,8 @@ You need PLB - personal locator device with Search and Rescue plan that cover Pa
 ### Cons
 * No 2 way messaging on gen 2/3/4 device
 * Coverage not so good, good enough for North India, but Panchgani not so good.
-* Messages take upto 20min to go, so keep the device pointed to open sky for at least that much time. Do not assume the message has gone, so in case of needing help leave the device on.
+* Messages take upto 20min to go, so keep the device pointed to open sky for at least that much time. Do not assume the message has gone, so in case of needing help leave the device on. At the moment SMS do not go at all, only email, so not good for non-SOS emergency situation
+* Non-existant customer service for outside US customers
 
 ## Inreach Mini
 ### Pros
