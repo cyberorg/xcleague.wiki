@@ -12,7 +12,7 @@ You need PLB - personal locator device with Search and Rescue plan that cover Pa
 * Uses AAA batteries so you can carry spare
 ### Cons
 * No 2 way messaging on gen 2/3/4 device
-* Coverage not so good, good enough for North India, but Panchgani not so good.
+* Coverage not so good, good for North India, not great for Panchgani, but works.
 * Messages take upto 20min to go, so keep the device pointed to open sky for at least that much time. Do not assume the message has gone, so in case of needing help leave the device on.
 
 ## Inreach Mini
