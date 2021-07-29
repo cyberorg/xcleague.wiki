@@ -1,6 +1,6 @@
 # What do you need?
-You need PLB - personal locator device with Search and Rescue plan that cover Paragliding. GEOS SAR-HR is the only membership in the world that provide this cover.
-
+You need PLB - personal locator device with Search and Rescue plan that cover Paragliding. GEOS SAR-HR is the only membership in the world that provide this cover. 
+.(NOTE: GEOS SUPPORT FOR SPOT DEVICES ENDS 1 SEPT 2021)
 [Spot available in India on Amazon](https://www.amazon.in/Globalstar-Spot-Gen4-Satellite-Tracker/dp/B08F998MFH/)
 
 #Spot or inreach?
