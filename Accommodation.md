@@ -1,4 +1,4 @@
-Houses for rent(Please edit the page if not available any more.
+Houses for rent(Please edit the page if not available any more).
 
 * 8882199301 Ashokji
 * 9418891722 Kantaji
