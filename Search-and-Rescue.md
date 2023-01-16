@@ -1,5 +1,5 @@
 # What do you need?
-You need PLB - personal locator device with Search and Rescue plan that cover Paragliding. [GEOS SAR-HR](https://my-geos.com/products/view/8c997b66-4b92-4691-98b6-d3c5615a95ad) for Garmin devices and [Global Overwatch & Rescue™ Plan](https://www.findmespot.com/en-us/products-services/additional-services/all-devices#Global-Overwatch--Rescue-Plan)are the only memberships in the world that provide this cover. 
+You need PLB - personal locator device with Search and Rescue plan that cover Paragliding. [GEOS SAR-HR](https://www.garmin.com/en-US/p/906397/pn/010-13002-SU) for Garmin devices and [Global Overwatch & Rescue™ Plan](https://www.findmespot.com/en-us/products-services/additional-services/all-devices#Global-Overwatch--Rescue-Plan)are the only memberships in the world that provide this cover. 
 .(NOTE: GEOS SUPPORT FOR SPOT DEVICES ENDS 1 SEPT 2021)
 [Spot available in India on Amazon](https://www.amazon.in/Globalstar-Spot-Gen4-Satellite-Tracker/dp/B08F998MFH/)
 
@@ -30,7 +30,7 @@ You need PLB - personal locator device with Search and Rescue plan that cover Pa
 1. Activate the device, add primary contact as local person or family or friend who will monitor your tracker and can be on the ground where SAR is needed. They will correspond with GEOS and multiple government and private agencies to get you rescued, so capabilities and willingness has to be there. Being primary contact is a huge responsibility(most likely high stress and fulltime) you are giving to someone, please check with the person beforehand if they want that kind of responsibility on your behalf, it should either be your very close friend or family member.
 2. Get the good basic plan from Spot or Inreach(Recreation 10min tracking or expedition 2 min tracking)
 3. Do not buy GEOS search and rescue plans from spot or inreach website as it is useless for our sport.
-4. Get SAR-HR membership from [HERE](https://my-geos.com/products/view/8c997b66-4b92-4691-98b6-d3c5615a95ad) instead.(NOTE: GEOS SUPPORT FOR SPOT DEVICES ENDS 1 SEPT 2021), Spot devices need [Global Overwatch & Rescue™ Plan](https://www.findmespot.com/en-us/products-services/additional-services/all-devices#Global-Overwatch--Rescue-Plan)
+4. Get SAR-HR membership from [HERE](https://www.garmin.com/en-US/p/906397/pn/010-13002-SU) instead. Spot devices need [Global Overwatch & Rescue™ Plan](https://www.findmespot.com/en-us/products-services/additional-services/all-devices#Global-Overwatch--Rescue-Plan)
 5. Once the device is activated, enable Map sharing from your device portal and setup your device on [flyxc.app](http://flyxc.app) to show live on the map with all other pilots. Spot/inreach can also be associated with your [livetrack24](http://livetrack24.com) account.
 6. Add your 3 pre-programmed messages e.g.
 * Just checking in, all is OK, myname's device (normal checkin message)
