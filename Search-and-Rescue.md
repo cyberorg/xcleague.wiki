@@ -36,7 +36,7 @@ You need PLB - personal locator device with Search and Rescue plan that cover Pa
 * Just checking in, all is OK, myname's device (normal checkin message)
 * Landed out, will make it home on my own, myname's device (if you land out or on bivi)
 * HELP! cannot make it home on my own, may have minor injury, meet me at my location(if you need help but do not want to trigger SOS and massive SAR operation)
-* Create a shared folder with your insurance, contacts, tracking link etc and share with your contacts. See [see this for example](https://drive.google.com/folderview?id=1-013irfId9kjVlY9njnTlCnhJLdxk9wx).
+* Create a shared folder with your insurance, contacts, tracking link etc and share with your contacts.
 
 # Cost?
 One time device cost $150-$400, recurring annual $300-$350. Inreach Recreation plan which is minimum required plan that provide live tracking, annual plan costs US $330. SAR-HR insurance is US $300.
