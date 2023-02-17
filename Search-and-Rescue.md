@@ -5,7 +5,7 @@ You need PLB - personal locator device with Search and Rescue plan that cover Pa
 
 #Spot or inreach?
 
-## Spot
+## Spot (No longer works in India)
 ### Pros
 * Lower device cost
 * 5 min tracking included in basic plan
@@ -21,7 +21,7 @@ You need PLB - personal locator device with Search and Rescue plan that cover Pa
 * good overall coverage
 
 ### Cons
-* expensive, both device and plans
+* expensive, both device and plans. For Recreational plan US $300 and SAR-HR US $300 per year.
 * Recreation plan only do 10 min tracking interval
 * [Unsure legal](https://support.garmin.com/en-US/?faq=Dq3CEPZjfRAhtToGD4Yrz9) status of two way satellite communication devices
 * Indian credit cards does not work for payments.
